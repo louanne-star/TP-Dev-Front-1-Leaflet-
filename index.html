@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bornes de Recharge - Nouvelle-Calédonie</title>
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.css" />
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="tools-panel">
+        <h2>Recherche</h2>
+        <input type="text" id="search-input" placeholder="Chercher par ville, nom...">
+        <button id="btn-itineraire">📍 Itinéraire vers la plus proche</button>
+    </div>
+
+    <aside id="details-panel" class="hidden">
+        <button id="close-panel">✖ Fermer</button>
+        <div id="details-content">
+            <p>Cliquez sur un marqueur pour voir les détails.</p>
+        </div>
+    </aside>
+
+    <div id="map"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.js"></script>
+    
+    <script src="js/dev_front.js"></script>
+</body>
+</html>
